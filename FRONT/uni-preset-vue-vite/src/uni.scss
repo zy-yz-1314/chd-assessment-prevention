@@ -1,0 +1,118 @@
+/**
+ * uni-app 内置常用样式变量（保留以兼容三方插件）
+ */
+
+/* 行为相关颜色 */
+$uni-color-primary: #1f6feb;
+$uni-color-success: #16a34a;
+$uni-color-warning: #d97706;
+$uni-color-error: #dc2626;
+
+/* 文字基本颜色 */
+$uni-text-color: #13243b;
+$uni-text-color-inverse: #fff;
+$uni-text-color-grey: #8595ae;
+$uni-text-color-placeholder: #8595ae;
+$uni-text-color-disable: #c0c0c0;
+
+/* 背景颜色 */
+$uni-bg-color: #fff;
+$uni-bg-color-grey: #f4f7fc;
+$uni-bg-color-hover: #eef3fb;
+$uni-bg-color-mask: rgba(9, 18, 33, 0.45);
+
+/* 边框颜色 */
+$uni-border-color: #e6ecf5;
+
+/* 文字尺寸 */
+$uni-font-size-sm: 24rpx;
+$uni-font-size-base: 28rpx;
+$uni-font-size-lg: 32rpx;
+
+/* 图片尺寸 */
+$uni-img-size-sm: 40rpx;
+$uni-img-size-base: 52rpx;
+$uni-img-size-lg: 80rpx;
+
+/* Border Radius */
+$uni-border-radius-sm: 8rpx;
+$uni-border-radius-base: 12rpx;
+$uni-border-radius-lg: 20rpx;
+$uni-border-radius-circle: 50%;
+
+/* 间距 */
+$uni-spacing-row-sm: 10rpx;
+$uni-spacing-row-base: 20rpx;
+$uni-spacing-row-lg: 30rpx;
+$uni-spacing-col-sm: 8rpx;
+$uni-spacing-col-base: 16rpx;
+$uni-spacing-col-lg: 24rpx;
+
+$uni-opacity-disabled: 0.4;
+
+/* 文章场景 */
+$uni-color-title: #13243b;
+$uni-font-size-title: 40rpx;
+$uni-color-subtitle: #51617b;
+$uni-font-size-subtitle: 34rpx;
+$uni-color-paragraph: #51617b;
+$uni-font-size-paragraph: 28rpx;
+
+/* =========================================================
+ * Clinical Calm 设计系统 —— 尺寸令牌（编译期 SCSS 变量，rpx 安全）
+ * 颜色 / 阴影 / 动效见 styles/global.scss 中的 CSS 自定义属性
+ * ======================================================= */
+
+/* 间距刻度 */
+$space-0: 0;
+$space-1: 8rpx;
+$space-2: 16rpx;
+$space-3: 24rpx;
+$space-4: 32rpx;
+$space-5: 40rpx;
+$space-6: 48rpx;
+$space-7: 64rpx;
+$space-8: 80rpx;
+$space-9: 96rpx;
+
+/* 圆角 */
+$radius-xs: 8rpx;
+$radius-sm: 12rpx;
+$radius-md: 20rpx;
+$radius-lg: 28rpx;
+$radius-xl: 36rpx;
+$radius-2xl: 44rpx;
+$radius-pill: 999rpx;
+
+/* 字号 */
+$fs-caption: 20rpx;
+$fs-xs: 22rpx;
+$fs-sm: 24rpx;
+$fs-base: 28rpx;
+$fs-md: 30rpx;
+$fs-lg: 34rpx;
+$fs-xl: 40rpx;
+$fs-2xl: 48rpx;
+$fs-3xl: 60rpx;
+$fs-display: 88rpx;
+
+/* 字重 */
+$fw-regular: 400;
+$fw-medium: 500;
+$fw-semibold: 600;
+$fw-bold: 700;
+
+/* 行高 */
+$lh-tight: 1.25;
+$lh-snug: 1.4;
+$lh-normal: 1.6;
+
+/* 控件高度 */
+$control-sm: 64rpx;
+$control-md: 80rpx;
+$control-lg: 96rpx;
+
+/* 字体族 */
+$font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC",
+  "HarmonyOS Sans SC", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial,
+  sans-serif;

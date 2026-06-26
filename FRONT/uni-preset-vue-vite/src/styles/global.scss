@@ -1,0 +1,181 @@
+/* =========================================================
+ * Clinical Calm — 全局基础样式 + 设计令牌（CSS 自定义属性）
+ * 颜色 / 阴影 / 动效在此定义，可运行时切换主题（含深色模式）
+ * 尺寸令牌（间距/圆角/字号）见 uni.scss 的 SCSS 变量
+ * ======================================================= */
+@import "@/uni.scss";
+
+/* ---- 深色主题令牌（供手动切换与系统偏好复用）---- */
+@mixin tokens-dark {
+  --c-bg: #0c1626;
+  --c-bg-soft: #0f1c30;
+  --c-surface: #122033;
+  --c-surface-2: #172a42;
+  --c-surface-3: #1d3350;
+  --c-hairline: #25374f;
+  --c-hairline-strong: #324863;
+
+  --c-ink: #eaf1fb;
+  --c-ink-2: #a7b6ce;
+  --c-ink-3: #6e7f99;
+
+  --c-primary: #4d93f5;
+  --c-primary-strong: #6aa6f8;
+  --c-primary-soft: rgba(77, 147, 245, 0.16);
+  --c-primary-ink: #9cc4fb;
+
+  --c-accent: #2dd4bf;
+  --c-accent-soft: rgba(45, 212, 191, 0.16);
+
+  --c-low: #34d399;
+  --c-low-soft: rgba(52, 211, 153, 0.16);
+  --c-med: #fbbf24;
+  --c-med-soft: rgba(251, 191, 36, 0.16);
+  --c-high: #f87171;
+  --c-high-soft: rgba(248, 113, 113, 0.16);
+  --c-crit: #fb7185;
+  --c-crit-soft: rgba(251, 113, 133, 0.18);
+
+  --c-on-primary: #ffffff;
+  --c-mask: rgba(3, 8, 16, 0.6);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 22px 56px rgba(0, 0, 0, 0.55);
+  --shadow-primary: 0 12px 34px rgba(77, 147, 245, 0.4);
+}
+
+/* ---- 浅色主题（默认）---- */
+:root {
+  --c-bg: #f3f7fd;
+  --c-bg-soft: #eaf1fb;
+  --c-surface: #ffffff;
+  --c-surface-2: #f4f7fc;
+  --c-surface-3: #edf2f9;
+  --c-hairline: #e6ecf5;
+  --c-hairline-strong: #d6e0ee;
+
+  --c-ink: #13243b;
+  --c-ink-2: #51617b;
+  --c-ink-3: #8595ae;
+
+  --c-primary: #1f6feb;
+  --c-primary-strong: #1557c0;
+  --c-primary-soft: #e8f1fe;
+  --c-primary-ink: #0b4fb8;
+
+  --c-accent: #0ea5a8;
+  --c-accent-soft: #e2f6f6;
+
+  --c-low: #16a34a;
+  --c-low-soft: #e7f6ec;
+  --c-med: #d97706;
+  --c-med-soft: #fbf1df;
+  --c-high: #dc2626;
+  --c-high-soft: #fceaea;
+  --c-crit: #991b1b;
+  --c-crit-soft: #f7e0e0;
+
+  --c-on-primary: #ffffff;
+  --c-mask: rgba(9, 18, 33, 0.45);
+
+  --shadow-xs: 0 1px 2px rgba(16, 30, 54, 0.05);
+  --shadow-sm: 0 3px 10px rgba(16, 30, 54, 0.06);
+  --shadow-md: 0 10px 28px rgba(16, 30, 54, 0.08);
+  --shadow-lg: 0 20px 50px rgba(16, 30, 54, 0.1);
+  --shadow-primary: 0 12px 30px rgba(31, 111, 235, 0.26);
+
+  --dur-fast: 140ms;
+  --dur: 240ms;
+  --dur-slow: 420ms;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 手动切换：在 <html> 上加 .t-dark / .t-light */
+:root.t-dark {
+  @include tokens-dark;
+}
+
+/* 跟随系统（未手动指定 .t-light 时）*/
+@media (prefers-color-scheme: dark) {
+  :root:not(.t-light) {
+    @include tokens-dark;
+  }
+}
+
+/* ---- 基础重置与排版 ---- */
+page {
+  background: var(--c-bg);
+  color: var(--c-ink);
+  font-family: $font-sans;
+  font-size: $fs-base;
+  line-height: $lh-normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+  transition: background-color var(--dur) var(--ease);
+}
+
+view,
+text,
+button,
+input,
+textarea,
+scroll-view,
+picker,
+image {
+  box-sizing: border-box;
+}
+
+/* 去除原生 button 的边框/底色，统一交由组件控制 */
+button {
+  margin: 0;
+  padding: 0;
+  font-family: inherit;
+  line-height: inherit;
+  background: transparent;
+}
+button::after {
+  border: none;
+}
+
+/* ---- 通用工具类 ---- */
+.u-num {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+.u-ellipsis {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.u-clamp-2 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+/* 1px 极细发丝线（适配高分屏）*/
+.u-hairline {
+  position: relative;
+}
+.u-hairline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--c-hairline);
+  transform: scaleY(0.5);
+  transform-origin: bottom;
+}
+
+/* 安全区辅助 */
+.u-safe-bottom {
+  padding-bottom: calc(env(safe-area-inset-bottom) + #{$space-3});
+}

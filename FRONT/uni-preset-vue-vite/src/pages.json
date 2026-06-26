@@ -1,0 +1,105 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/home/index",
+			"style": {
+				"navigationBarTitleText": "主页"
+			}
+		},
+		{
+			"path": "pages/login/index",
+			"style": {
+				"navigationBarTitleText": "登录"
+			}
+		},
+		{
+			"path": "pages/register/index",
+			"style": {
+				"navigationBarTitleText": "注册"
+			}
+		},
+		{
+			"path": "pages/profile/index",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/form/index",
+			"style": {
+				"navigationBarTitleText": "问卷"
+			}
+		},
+		{
+			"path": "pages/assistant/index",
+			"style": {
+				"navigationBarTitleText": "健康助手"
+			}
+		},
+		{
+			"path": "pages/questionnaire2/index",
+			"style": {
+				"navigationBarTitleText": "问卷二"
+			}
+		},
+		{
+			"path": "pages/test-api/index",
+			"style": {
+				"navigationBarTitleText": "API测试"
+			}
+		},
+		{
+			"path": "pages/result/index",
+			"style": {
+				"navigationBarTitleText": "风险评估报告"
+			}
+		},
+		{
+			"path": "pages/knowledge-detail/index",
+			"style": {
+				"navigationBarTitleText": "健康知识详情"
+			}
+		},
+		{
+			"path": "pages/history-reports/index",
+			"style": {
+				"navigationBarTitleText": "历史风险报告",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/data-analysis/index",
+			"style": {
+				"navigationBarTitleText": "历史数据分析",
+				"navigationStyle": "custom"
+			}
+		}
+	],
+	"tabBar": {
+		"custom": true,
+		"color": "#8595ae",
+		"selectedColor": "#1f6feb",
+		"borderStyle": "white",
+		"backgroundColor": "#ffffff",
+		"list": [
+			{
+				"pagePath": "pages/home/index",
+				"text": "主页"
+			},
+			{
+				"pagePath": "pages/assistant/index",
+				"text": "健康助手"
+			},
+			{
+				"pagePath": "pages/profile/index",
+				"text": "我的"
+			}
+		]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "心衡",
+		"navigationBarBackgroundColor": "#ffffff",
+		"backgroundColor": "#f3f7fd"
+	}
+}
